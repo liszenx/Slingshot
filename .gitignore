@@ -1,0 +1,6 @@
+bin/
+obj/
+*.user
+.vs/
+GameData/Slingshot/Plugins/*.dll
+GameData/Slingshot/Plugins/*.pdb

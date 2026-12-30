@@ -1,0 +1,9 @@
+<Project>
+  <PropertyGroup>
+    <!-- Path to your KSP install. Override with: dotnet build -p:KSPDir="D:\Games\KSP" -->
+    <KSPDir Condition="'$(KSPDir)' == ''">C:\Program Files (x86)\Steam\steamapps\common\Kerbal Space Program</KSPDir>
+    <LangVersion>9.0</LangVersion>
+    <Nullable>disable</Nullable>
+    <Version>0.2.0</Version>
+  </PropertyGroup>
+</Project>

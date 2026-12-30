@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Slingshot.Core/Slingshot.Core.csproj" />
+    <Project Path="src/Slingshot/Slingshot.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Slingshot.Tests/Slingshot.Tests.csproj" />
+  </Folder>
+</Solution>
